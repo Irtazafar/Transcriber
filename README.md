@@ -1,2 +1,3 @@
 # Transcriber
-WhisperLive AI – Real-Time Voice Transcription with Smart Voice Activity Detection
+WhisperLive AI is a real-time speech-to-text system built with OpenAI’s Whisper model and an intelligent VAD.
+
